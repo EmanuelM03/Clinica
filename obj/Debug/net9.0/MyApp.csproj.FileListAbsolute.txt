@@ -1,0 +1,14 @@
+/home/emanuel/Documentos/M03/MyApp/bin/Debug/net9.0/MyApp
+/home/emanuel/Documentos/M03/MyApp/bin/Debug/net9.0/MyApp.deps.json
+/home/emanuel/Documentos/M03/MyApp/bin/Debug/net9.0/MyApp.runtimeconfig.json
+/home/emanuel/Documentos/M03/MyApp/bin/Debug/net9.0/MyApp.dll
+/home/emanuel/Documentos/M03/MyApp/bin/Debug/net9.0/MyApp.pdb
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfoInputs.cache
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.AssemblyInfo.cs
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.csproj.CoreCompileInputs.cache
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.dll
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/refint/MyApp.dll
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.pdb
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/MyApp.genruntimeconfig.cache
+/home/emanuel/Documentos/M03/MyApp/obj/Debug/net9.0/ref/MyApp.dll
